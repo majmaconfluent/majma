@@ -209,4 +209,276 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/meaning.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-sens.html"/>
   </url>
+  <url>
+    <loc>https://majma.me/en/the-fitra-and-dignity.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/la-fitra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-fitra-and-dignity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/la-fitra.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-heart.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-coeur.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-heart.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-coeur.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-first-word.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-premier-mot.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-first-word.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-premier-mot.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-breath.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-souffle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-breath.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-souffle.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-quran-in-practice.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-coran-en-pratique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-quran-in-practice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-coran-en-pratique.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-source-and-the-river.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/la-source-et-le-fleuve.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-source-and-the-river.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/la-source-et-le-fleuve.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/meaning-before-the-how.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-sens-avant-le-comment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/meaning-before-the-how.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-sens-avant-le-comment.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-part-of-the-witness.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/la-part-du-temoin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-part-of-the-witness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/la-part-du-temoin.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/averroes-and-the-right-of-reason.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/averroes-la-raison.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/averroes-and-the-right-of-reason.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/averroes-la-raison.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/reason-and-revelation.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/raison-et-revelation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/reason-and-revelation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/raison-et-revelation.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-symbolic-reading.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/la-lecture-symbolique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-symbolic-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/la-lecture-symbolique.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/semitic-rhetoric.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/la-rhetorique-semitique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/semitic-rhetoric.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/la-rhetorique-semitique.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/words-and-the-world.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/les-mots-et-le-monde.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/words-and-the-world.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/les-mots-et-le-monde.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/shahrour-the-book-and-the-quran.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/shahrour-le-livre-et-le-coran.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/shahrour-the-book-and-the-quran.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/shahrour-le-livre-et-le-coran.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-law-of-limits.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/la-loi-de-limites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-law-of-limits.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/la-loi-de-limites.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/believing-and-wanting-to-understand.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/croire-et-vouloir-comprendre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/believing-and-wanting-to-understand.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/croire-et-vouloir-comprendre.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/when-faith-begins-to-reason.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/quand-la-foi-se-met-a-raisonner.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/when-faith-begins-to-reason.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/quand-la-foi-se-met-a-raisonner.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/i-and-thou.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/je-et-tu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/i-and-thou.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/je-et-tu.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-ego-and-its-image.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-moi-et-son-image.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-ego-and-its-image.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-moi-et-son-image.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/finitude.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/la-finitude.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/finitude.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/la-finitude.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/what-stops-us.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/ce-qui-arrete.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/what-stops-us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/ce-qui-arrete.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-world-between-two.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-monde-imaginal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-world-between-two.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-monde-imaginal.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-archetype-and-the-totem-animal.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/l-archetype-et-l-animal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-archetype-and-the-totem-animal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/l-archetype-et-l-animal.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/mastering-desire.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/maitriser-le-desir.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/mastering-desire.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/maitriser-le-desir.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-destinies-of-the-ego.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/les-destins-du-moi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-destinies-of-the-ego.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/les-destins-du-moi.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-fine-tuned-universe.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/l-univers-ajuste.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-fine-tuned-universe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/l-univers-ajuste.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-two-books.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/les-deux-livres.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-two-books.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/les-deux-livres.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-disenchantment-of-the-world.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-desenchantement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-disenchantment-of-the-world.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-desenchantement.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-problem-of-evil.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-probleme-du-mal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-problem-of-evil.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-probleme-du-mal.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-circle-no-one-escapes.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-cercle-que-personne-nevite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-circle-no-one-escapes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-cercle-que-personne-nevite.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/what-it-means-to-philosophize.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/ce-que-veut-dire-philosopher.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/what-it-means-to-philosophize.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/ce-que-veut-dire-philosopher.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/what-sets-a-school-apart.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/ce-qui-distingue-une-ecole.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/what-sets-a-school-apart.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/ce-qui-distingue-une-ecole.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/what-sets-a-religion-apart.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/ce-qui-distingue-une-religion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/what-sets-a-religion-apart.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/ce-qui-distingue-une-religion.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-ignorance-we-manufacture.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/lignorance-quon-fabrique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-ignorance-we-manufacture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/lignorance-quon-fabrique.html"/>
+  </url>
 </urlset>
