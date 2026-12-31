@@ -137,4 +137,52 @@
   <url><loc>https://majma.me/croire-et-vouloir-comprendre.html</loc><lastmod>2026-07-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://majma.me/ce-que-veut-dire-philosopher.html</loc><lastmod>2026-07-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://majma.me/le-cercle-que-personne-nevite.html</loc><lastmod>2026-07-21</lastmod><priority>0.7</priority></url>
+  <url>
+    <loc>https://majma.me/en/the-inkless-century.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-siecle-sans-encre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-inkless-century.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-siecle-sans-encre.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/three-doors-to-the-same-room.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/trois-portes-pour-la-meme-piece.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/three-doors-to-the-same-room.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/trois-portes-pour-la-meme-piece.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-shadow-and-the-nafs.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/ombre-et-nafs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-shadow-and-the-nafs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/ombre-et-nafs.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/dreams.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/les-reves.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/dreams.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/les-reves.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/jung-in-ten-minutes.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/jung-en-dix-minutes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/jung-in-ten-minutes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/jung-en-dix-minutes.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-blood-we-no-longer-see.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-sang-quon-ne-voit-plus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-blood-we-no-longer-see.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-sang-quon-ne-voit-plus.html"/>
+  </url>
 </urlset>
