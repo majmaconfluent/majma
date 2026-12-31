@@ -185,4 +185,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-blood-we-no-longer-see.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-sang-quon-ne-voit-plus.html"/>
   </url>
+  <url>
+    <loc>https://majma.me/en/the-texts.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-coran.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-texts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-coran.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/the-soul.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/lame.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/the-soul.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/lame.html"/>
+  </url>
+  <url>
+    <loc>https://majma.me/en/meaning.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://majma.me/le-sens.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://majma.me/en/meaning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://majma.me/le-sens.html"/>
+  </url>
 </urlset>
